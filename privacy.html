@@ -1,0 +1,58 @@
+<!doctype html>
+<!-- SAVE AS: privacy.html · LOCATION: C:/MarvelApps/collectionhub/privacy.html
+     Collection Hub privacy policy (app v1.79, 2026-11-27). Same structure as Job Hub's and Cooking Hub's. Plain words; only claims the
+     code actually backs (shared Hub engine in the Day Hub repo, DH_MODE "collection" + collection.js). Update the date whenever a data
+     flow changes (e.g. when cloud photo storage is added). -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Collection Hub Privacy</title>
+  <link rel="icon" type="image/png" href="icon-192.png">
+  <style>
+    :root { --bg: #f6f3ec; --fg: #14203f; --dim: #56607a; --accent: #9a6b12; --line: rgba(0,0,0,.12); }
+    @media (prefers-color-scheme: dark) { :root { --bg: #040b1f; --fg: #eef1f8; --dim: #b8c0d6; --accent: #ffd27a; --line: rgba(255,255,255,.14); } }
+    body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+    main { max-width: 720px; margin: 0 auto; padding: 28px 16px 60px; }
+    h1 { font-size: 28px; margin: 0 0 4px; } h2 { font-size: 19px; margin: 28px 0 6px; }
+    .dim { color: var(--dim); font-size: 14px; } a { color: var(--accent); }
+    .wrap { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; font-size: 15px; } td, th { text-align: left; vertical-align: top; padding: 8px 6px; border-bottom: 1px solid var(--line); }
+    th { font-size: 13px; color: var(--dim); font-weight: 600; }
+  </style>
+</head>
+<body><main>
+  <h1>Collection Hub privacy policy</h1>
+  <p class="dim">Collection Hub is an app by Marvel Corp, part of the Hub family of apps. Last updated November 27, 2026.</p>
+
+  <h2>The short version</h2>
+  <p>What you put in Collection Hub stays on your phone, photos included. There are no Collection Hub accounts, no ad trackers and no analytics in the app. The website version, opened in a web browser, adds one to an anonymous visit count when a page opens - only which page and where the visitor came from, with no cookies, no account and nothing you type. The installed app never does this. Your information is never sold and never used for advertising. The things that leave your phone with your information in them are the optional AI helper (Snap &amp; Value and 💡 Ask) and the optional backup, listed below.</p>
+
+  <h2>What stays on your phone</h2>
+  <p>Everything you add: the kinds of things you collect, each piece's name, category, year, maker, edition, grade, certification number, what you paid, when and where you bought it, where you keep it, insurance notes, your notes, its photos, and every value you record with where it came from (your own estimate, a real sale you typed in, or the AI helper's estimate). Your information is saved in your browser's storage on your phone and your photos in the browser's photo storage on your phone (IndexedDB). We cannot see them.</p>
+  <p><b>Where you keep your pieces is private.</b> It stays on your phone. It is never sent anywhere, the AI helper included, and it is not in the listing text Collection Hub writes for you.</p>
+  <p><b>Deleting:</b> ⚙ Settings → <b>Your data</b> → <b>Erase everything</b> deletes your Collection Hub information on the phone. One piece: open it → <b>Delete</b> (tap twice) removes it and its photos.</p>
+
+  <h2>What leaves your phone, and why</h2>
+  <div class="wrap"><table>
+    <tr><th>When</th><th>What is sent</th><th>To whom</th></tr>
+    <tr><td>Always (opening the app)</td><td>Normal web requests (your IP address, browser type). Nothing about you or your collection is sent.</td><td>GitHub Pages, which hosts the app, and Google Fonts, which supplies the lettering.</td></tr>
+    <tr><td>If you enter a city or ZIP for weather (optional, in ⚙)</td><td>The city or ZIP code you enter, then that place's map location</td><td>Open-Meteo (weather and place search). For US ZIP codes, also Zippopotam.us.</td></tr>
+    <tr><td>If you use Snap &amp; Value with the AI helper on</td><td>The photo you take (made smaller on your phone first, about 1024 pixels) and the kind of item you picked, if any</td><td>Our relay (a Google Apps Script run by Marvel Corp), which passes it to Anthropic's Claude to suggest what the piece is and a rough value (<a href="https://www.anthropic.com/legal/privacy" target="_blank" rel="noopener">Anthropic's privacy policy</a>). The relay does not save your photo. You check every field before anything is saved.</td></tr>
+    <tr><td>If you use 💡 Ask with the AI helper on</td><td>Your question, your totals, and up to 40 of your pieces: name, category, year, grade, whether it is certified (not the number), what you paid, and its latest value with where that value came from. Never where you keep them, your notes, where you bought them or your photos.</td><td>Our relay, which passes it to Anthropic's Claude to get the answer. The relay does not save your text.</td></tr>
+    <tr><td>If you tap Research Sold Prices</td><td>The piece's name and year, as search words</td><td>The site you pick (eBay, PriceCharting or Heritage Auctions), which opens under its own privacy policy</td></tr>
+    <tr><td>If you tap Copy Listing or Open UseMart</td><td>The listing text, onto your phone's clipboard; Open UseMart opens usemart.net</td><td>Wherever you paste it. UseMart is a separate site with its own privacy policy.</td></tr>
+    <tr><td>If you export a spreadsheet or print the insurance report</td><td>Your collection, into a file on your phone or to your printer</td><td>Wherever you send it</td></tr>
+    <tr><td>If you turn on backup</td><td>A copy of your Collection Hub information (not the photos)</td><td>A hidden app folder in <b>your own</b> Google Drive. Only the Hub apps on your devices can read it. We cannot.</td></tr>
+  </table></div>
+
+  <h2>Values are estimates, not appraisals</h2>
+  <p>Every value in Collection Hub is labeled with where it came from. An AI estimate is a starting guess from one photo - it is not sold-price evidence. Check recent sold prices, and for anything valuable or for insurance, get a professional appraisal. Nothing in the app is financial, legal or insurance advice.</p>
+
+  <h2>Children</h2>
+  <p>Collection Hub is made for adults. It has no accounts and does not knowingly collect information from children under 13.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about privacy: <a href="mailto:smarvel1963@gmail.com">smarvel1963@gmail.com</a>.</p>
+</main></body>
+</html>

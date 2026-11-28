@@ -1,0 +1,37 @@
+{
+  "id": "/collectionhub/",
+  "name": "Collection Hub",
+  "short_name": "Collection Hub",
+  "description": "Collection Hub by Marvel Corp - collect it, track it, value it. Coins, comics, cards, games, toys, watches, jewelry, vinyl and antiques: every piece with its photos, what you paid, grade and certification, and its value history. Snap & Value suggests what a piece is and a rough value from a photo (always labeled as an AI estimate, with links to real sold prices). Insurance report, spreadsheet export and a should-I-grade-it calculator. Data and photos stay on your phone.",
+  "lang": "en-US",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#040b1f",
+  "theme_color": "#040b1f",
+  "categories": [
+    "lifestyle",
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
