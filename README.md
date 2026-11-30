@@ -23,13 +23,17 @@ look, loaded only here).
 - AI credits (Scott 11/27 "yes those numbers"): 100 a month with the plan, counted on the RELAY per member (relay v25): a scan = 1, a
   refresh = 1 per 10 pieces; +100 a month per "+100 AI credits" add-on ($0.99/month, web only). Out of credits: the app says so and
   offers more; typing values by hand never needs credits. tests/relay_check.js runs the real relay code against a fake Whop + Claude.
-- Own data on the phone (collectionhub.v1, S.cl) in the normal backup; photos in IndexedDB "collectionhub.photos" (NOT in the backup
-  yet - cloud photo storage is a later step, on the Photo Hub cloud). Erase deletes the photos too. Where a piece is kept is never
-  sent to Ask and never put in the listing text.
-- Price (Scott 11/27 ~8:10 PM): $2.99/month after 30 free days, with 100 AI credits a month and 10 GB of cloud photo storage (coming -
-  shown as "coming soon"; the +50 GB $1.99/month add-on is offered only once the cloud exists). Nothing locks and nothing sells until
-  Scott creates the Whop products and their links go in dayhub/features.js (COLLECTION_CHECKOUT_URL, COLLECTION_CREDITS_URL). Day Hub
-  Pro also unlocks it. The Play app never shows a price or a Whop link.
+- Own data on the phone (collectionhub.v1, S.cl) in the normal backup; photos in IndexedDB "collectionhub.photos". Erase deletes the
+  phone's photos (never the cloud's). Where a piece is kept is never sent to Ask and never put in the listing text.
+- CLOUD PHOTOS (11/29): a member's photos back up to photohub-cloud /v1/cl/ (Cloudflare Worker -> Backblaze B2, cl/<member>/p/) with
+  a cloud pass the relay signs (v29 clcloud; the Worker checks it once with clcheck). One request a photo up, one a photo back on a new
+  phone, one "how much" when the plan box opens. On/Off in More, "Delete my cloud photos", deleting a piece deletes its cloud photo.
+- Price (Scott 11/27 ~8:10 PM): $2.99/month after 30 free days, with 100 AI credits a month and 10 GB of cloud photo storage; the
+  +50 GB $1.99/month add-on shows once its Whop link exists. Nothing locks and nothing sells until Scott creates the Whop products and
+  their links go in dayhub/features.js (COLLECTION_CHECKOUT_URL, COLLECTION_CREDITS_URL, COLLECTION_STORAGE_URL). Day Hub Pro also
+  unlocks it. The Play app never shows a price or a Whop link.
+- Google Play (prepared 11/29, nothing uploaded): C:\MarvelApps\android\collectionhub (TWA, com.marvelcorp.collectionhub, bundle
+  app-release-bundle.aab), listing\ (listing.txt + art from make_play_listing_collectionhub.py), data_safety\collectionhub_data_safety.csv.
 - Icons: gold stacked layers on deep navy, drawn in code - docs/collectionhub_design_2026-11-27/make_collectionhub_icons.py.
 - Release order: create the repo smarvel1963-ops/collectionhub, Pages Source = "Deploy from a branch" (main, root), push THIS repo,
   then the Day Hub repo (the engine with collection.js).
